@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="mailto:manuelchicapinera@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:hola@manuelchica.dev"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/manuel-umu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://img.shields.io/badge/Murcia,_España-FF4B4B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación"/>
 </p>
